@@ -24,3 +24,5 @@ dmypy.json
 
 # Ruff stuff:
 .ruff_cache/
+
+.DS_Store
